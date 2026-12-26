@@ -2,86 +2,56 @@
 
 # 🧰 CraftMedic
 
-**Майнкрафт вылетел? Разберёмся, почему.**
+### Minecraft вылетает? Узнай, почему.
 
-Бесплатный помощник по диагностике Minecraft Java Edition для Windows.
+Бесплатная программа для игроков **Minecraft Java Edition**. Открой журнал ошибки, и CraftMedic объяснит возможную причину простыми словами и подскажет, что попробовать дальше.
 
-[**⬇ Скачать CraftMedic**](https://github.com/ffastlynx-svg/CraftMedic-Releases/releases/latest) · [Что нового?](https://github.com/ffastlynx-svg/CraftMedic-Releases/releases)
+## [⬇ Скачать бесплатно](https://github.com/ffastlynx-svg/CraftMedic-Releases/releases/latest)
 
-Windows 10/11 · x64 · Русский / English
+Windows 10/11 (64-бит) · Русский / English
+
+[Что нового](https://github.com/ffastlynx-svg/CraftMedic-Releases/releases)
 
 </div>
 
 ---
 
-## Зачем нужен CraftMedic?
+## Чем поможет?
 
-Знакомая ситуация: запускаешь сборку, Minecraft закрывается, а в лаунчере появляется код ошибки. Отчёт о вылете состоит из сотен строк на английском, и непонятно, с чего начать.
+- Игра не запускается или вылетает.
+- Моды не работают вместе или не хватает нужного мода.
+- Возникают ошибки графики или подключения.
 
-CraftMedic помогает превратить технические сообщения из лога в понятные подсказки: **что произошло, где это видно и что можно попробовать сделать дальше.**
+**Как пользоваться:** открой в CraftMedic журнал игры (`latest.log`) или отчёт о вылете. Программа предложит возможную причину и дальнейшие действия.
 
-Не нужно быть программистом, чтобы начать разбираться в проблеме.
+Бесплатно, без отправки игровых журналов в интернет. Проект ещё развивается и распознаёт не все ошибки. Если подсказка не помогла, напиши через кнопку «Обратная связь» в приложении.
 
-## Как это работает
+<details>
+<summary>Установка и технические подробности</summary>
 
-| Шаг | Что сделать |
-| :---: | --- |
-| **1** | Найди журнал игры (`latest.log`) или отчёт о вылете из папки `crash-reports`. |
-| **2** | Открой файл в CraftMedic. |
-| **3** | Посмотри результат диагностики, связанные строки лога и рекомендации. |
+На странице последней версии нажми «Скачать для Windows» и запусти скачанный EXE. Права администратора не нужны. Установщик пока без цифровой подписи. Файлы JSON и SHA256SUMS предназначены для обновлений и проверки скачивания.
 
-> [!NOTE]
-> CraftMedic пока развивается. В текущей версии есть пять экспериментальных проверок логов Minecraft Java Edition. Не каждый вылет можно объяснить по одному журналу: иногда нужен отчёт Java или дополнительная информация. Приложение не заменяет проверку причины вылета.
+Проверку обновлений на GitHub можно отключить в настройках. Обратная связь отправляется только по твоему действию, с предпросмотром; игровые журналы и файлы автоматически не прикладываются. Перед передачей отчёта проверь его содержимое.
 
-## Что уже есть
+CraftMedic использует экспериментальные проверки; иногда для выяснения причины нужны дополнительные сведения.
 
-- 🔎 **Диагностика логов** — приложение ищет известные признаки ошибок и показывает связанные строки.
-- 💬 **Понятные пояснения** — можно прочитать, что означает найденная проблема и что проверить.
-- 🔄 **Проверка обновлений** — новые версии доступны прямо через приложение; изменения можно прочитать перед установкой.
-- 📝 **Обратная связь** — если подсказка не помогла, сообщить об ошибке или предложить идею можно прямо из приложения.
-
-## Установка
-
-1. Открой [страницу последней версии](https://github.com/ffastlynx-svg/CraftMedic-Releases/releases/latest).
-2. В разделе **Assets** скачай файл `CraftMedic-…-win-x64.exe`.
-3. Запусти установщик и следуй инструкции на экране.
-
-Приложение устанавливается для текущего пользователя Windows без прав администратора. Файлы `craftmedic.json` и `SHA256SUMS.txt` используются для проверки обновлений и контрольных сумм; скачивать их для обычной установки не нужно.
-
-> [!IMPORTANT]
-> Установщик пока без подписи Authenticode. Скачивай его только из этого репозитория и при необходимости сверяй контрольную сумму из релиза.
-
-## Твои данные — твои
-
-Игровые журналы обрабатываются локально на компьютере. При проверке обновлений CraftMedic запрашивает сведения о версии на GitHub; автопроверку можно отключить в настройках.
-
-Обратная связь отправляется только по твоему действию, с предварительным просмотром сообщения. Игровые логи и файлы автоматически к ней не прикладываются.
-
-## Помоги сделать CraftMedic лучше
-
-Проект находится на ранней стадии. Если программа ошиблась в диагнозе, чего-то не поняла или оказалась неудобной, воспользуйся кнопкой **«Обратная связь»** внутри приложения. Особенно полезно рассказать, какая ошибка возникла и что помогло её устранить.
-
-Основная диагностика задумана как бесплатная: хочется, чтобы помощь была доступна каждому.
-
----
+</details>
 
 <details>
 <summary>🇬🇧 English</summary>
 
-### What is CraftMedic?
+**Minecraft keeps crashing? Find out why.**
 
-CraftMedic is a free, beginner-friendly Minecraft Java Edition log analyzer for Windows. It helps you understand common errors by showing relevant log lines, explanations and suggested next steps. It is an early version with five experimental diagnostic checks; not every crash can be solved from a single log.
+CraftMedic is a free app for Minecraft Java Edition players. Open your game log or crash report and get plain-language explanations and suggestions for what to try next.
 
-[**Download the latest release**](https://github.com/ffastlynx-svg/CraftMedic-Releases/releases/latest)
+[Download for Windows](https://github.com/ffastlynx-svg/CraftMedic-Releases/releases/latest) · [What's new](https://github.com/ffastlynx-svg/CraftMedic-Releases/releases)
 
-Download the Windows x64 `.exe` under **Assets** and run the installer. No administrator rights are needed. The installer is not Authenticode-signed.
-
-Game logs are processed locally. The app checks GitHub for updates, which can be disabled in Settings. Feedback is sent only when you choose to submit it; logs and files are not attached automatically.
+Windows 10/11 (64-bit). Logs stay on your computer. Early release; not every problem can be diagnosed. The installer is unsigned.
 
 </details>
 
 <div align="center">
 
-**Made for players who would rather play than debug.** 🎮
+🎮 Больше времени на игру, меньше на поиск ошибок.
 
 </div>
